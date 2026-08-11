@@ -1,0 +1,70 @@
+{
+  "version": "1.0.0",
+  "description": "50 Standardized Natural-Language Task Prompts for AI Parser Evaluation",
+  "referenceContext": {
+    "currentLocalDate": "2026-08-09",
+    "currentLocalTime": "12:00",
+    "dayOfWeek": "Sunday",
+    "ianaTimezone": "UTC",
+    "timezoneOffset": "+00:00"
+  },
+  "cases": [
+    { "id": 1, "category": "explicit_date", "prompt": "Submit tax return by 2026-04-15", "expected": { "title": "Submit tax return", "dueDate": "2026-04-15", "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 2, "category": "explicit_date", "prompt": "Pay invoice on 2026-09-01", "expected": { "title": "Pay invoice", "dueDate": "2026-09-01", "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 3, "category": "explicit_date", "prompt": "Doctor appointment 2026-10-10", "expected": { "title": "Doctor appointment", "dueDate": "2026-10-10", "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 4, "category": "explicit_date", "prompt": "Renew passport due 2026-12-31", "expected": { "title": "Renew passport", "dueDate": "2026-12-31", "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 5, "category": "explicit_date", "prompt": "Car maintenance on 2026-08-20", "expected": { "title": "Car maintenance", "dueDate": "2026-08-20", "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 6, "category": "explicit_date", "prompt": "File report by 2026-08-15", "expected": { "title": "File report", "dueDate": "2026-08-15", "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 7, "category": "explicit_date", "prompt": "Dentist visit 2026-11-05", "expected": { "title": "Dentist visit", "dueDate": "2026-11-05", "dueTime": null, "priority": "medium", "category": null } },
+
+    { "id": 8, "category": "relative_date", "prompt": "Call dentist next Tuesday", "expected": { "title": "Call dentist", "dueDate": "2026-08-11", "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 9, "category": "relative_date", "prompt": "Pay electricity bill tomorrow", "expected": { "title": "Pay electricity bill", "dueDate": "2026-08-10", "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 10, "category": "relative_date", "prompt": "Buy groceries today", "expected": { "title": "Buy groceries", "dueDate": "2026-08-09", "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 11, "category": "relative_date", "prompt": "Finish presentation by Friday", "expected": { "title": "Finish presentation", "dueDate": "2026-08-14", "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 12, "category": "relative_date", "prompt": "Clean garage next Monday", "expected": { "title": "Clean garage", "dueDate": "2026-08-10", "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 13, "category": "relative_date", "prompt": "Submit assignment tomorrow", "expected": { "title": "Submit assignment", "dueDate": "2026-08-10", "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 14, "category": "relative_date", "prompt": "Water plants next Sunday", "expected": { "title": "Water plants", "dueDate": "2026-08-16", "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 15, "category": "relative_date", "prompt": "Book flight tickets next Wednesday", "expected": { "title": "Book flight tickets", "dueDate": "2026-08-12", "dueTime": null, "priority": "medium", "category": null } },
+
+    { "id": 16, "category": "date_time", "prompt": "Team sync tomorrow at 2:30 PM", "expected": { "title": "Team sync", "dueDate": "2026-08-10", "dueTime": "14:30", "priority": "medium", "category": null } },
+    { "id": 17, "category": "date_time", "prompt": "Dinner tonight at 19:00", "expected": { "title": "Dinner", "dueDate": "2026-08-09", "dueTime": "19:00", "priority": "medium", "category": null } },
+    { "id": 18, "category": "date_time", "prompt": "Call mom tomorrow at 10 AM", "expected": { "title": "Call mom", "dueDate": "2026-08-10", "dueTime": "10:00", "priority": "medium", "category": null } },
+    { "id": 19, "category": "date_time", "prompt": "Client call on Friday at 4 PM", "expected": { "title": "Client call", "dueDate": "2026-08-14", "dueTime": "16:00", "priority": "medium", "category": null } },
+    { "id": 20, "category": "date_time", "prompt": "Interview next Monday at 9:00 AM", "expected": { "title": "Interview", "dueDate": "2026-08-10", "dueTime": "09:00", "priority": "medium", "category": null } },
+    { "id": 21, "category": "date_time", "prompt": "Gym workout today at 6:30 PM", "expected": { "title": "Gym workout", "dueDate": "2026-08-09", "dueTime": "18:30", "priority": "medium", "category": null } },
+    { "id": 22, "category": "date_time", "prompt": "Project demo tomorrow at 11:30", "expected": { "title": "Project demo", "dueDate": "2026-08-10", "dueTime": "11:30", "priority": "medium", "category": null } },
+
+    { "id": 23, "category": "no_date", "prompt": "Buy groceries and paper towels", "expected": { "title": "Buy groceries and paper towels", "dueDate": null, "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 24, "category": "no_date", "prompt": "Read chapter 4 of operating systems book", "expected": { "title": "Read chapter 4 of operating systems book", "dueDate": null, "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 25, "category": "no_date", "prompt": "Organize desk cables", "expected": { "title": "Organize desk cables", "dueDate": null, "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 26, "category": "no_date", "prompt": "Refactor authentication handler", "expected": { "title": "Refactor authentication handler", "dueDate": null, "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 27, "category": "no_date", "prompt": "Review pull request for API changes", "expected": { "title": "Review pull request for API changes", "dueDate": null, "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 28, "category": "no_date", "prompt": "Backup laptop files", "expected": { "title": "Backup laptop files", "dueDate": null, "dueTime": null, "priority": "medium", "category": null } },
+
+    { "id": 29, "category": "ambiguous", "prompt": "Do homework soon", "expected": { "title": "Do homework soon", "dueDate": null, "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 30, "category": "ambiguous", "prompt": "Fix car sometime", "expected": { "title": "Fix car sometime", "dueDate": null, "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 31, "category": "ambiguous", "prompt": "Update resume eventually", "expected": { "title": "Update resume eventually", "dueDate": null, "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 32, "category": "ambiguous", "prompt": "Check out new coffee shop later", "expected": { "title": "Check out new coffee shop later", "dueDate": null, "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 33, "category": "ambiguous", "prompt": "Learn rust language someday", "expected": { "title": "Learn rust language someday", "dueDate": null, "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 34, "category": "ambiguous", "prompt": "Plan summer vacation trip", "expected": { "title": "Plan summer vacation trip", "dueDate": null, "dueTime": null, "priority": "medium", "category": null } },
+
+    { "id": 35, "category": "priority", "prompt": "Urgent: fix server crash", "expected": { "title": "Fix server crash", "dueDate": null, "dueTime": null, "priority": "high", "category": null } },
+    { "id": 36, "category": "priority", "prompt": "Low priority: clean garage", "expected": { "title": "Clean garage", "dueDate": null, "dueTime": null, "priority": "low", "category": null } },
+    { "id": 37, "category": "priority", "prompt": "High priority submit proposal by Friday", "expected": { "title": "Submit proposal", "dueDate": "2026-08-14", "dueTime": null, "priority": "high", "category": null } },
+    { "id": 38, "category": "priority", "prompt": "Medium priority review budget", "expected": { "title": "Review budget", "dueDate": null, "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 39, "category": "priority", "prompt": "ASAP pay tuition fee high priority", "expected": { "title": "Pay tuition fee", "dueDate": null, "dueTime": null, "priority": "high", "category": null } },
+    { "id": 40, "category": "priority", "prompt": "Low priority sort old emails", "expected": { "title": "Sort old emails", "dueDate": null, "dueTime": null, "priority": "low", "category": null } },
+
+    { "id": 41, "category": "category_hashtag", "prompt": "Prepare slides #work", "expected": { "title": "Prepare slides", "dueDate": null, "dueTime": null, "priority": "medium", "category": "work" } },
+    { "id": 42, "category": "category_hashtag", "prompt": "Buy milk under household", "expected": { "title": "Buy milk", "dueDate": null, "dueTime": null, "priority": "medium", "category": "household" } },
+    { "id": 43, "category": "category_hashtag", "prompt": "Finish homework #school tomorrow", "expected": { "title": "Finish homework", "dueDate": "2026-08-10", "dueTime": null, "priority": "medium", "category": "school" } },
+    { "id": 44, "category": "category_hashtag", "prompt": "Doctor checkup #health on 2026-09-10", "expected": { "title": "Doctor checkup", "dueDate": "2026-09-10", "dueTime": null, "priority": "medium", "category": "health" } },
+    { "id": 45, "category": "category_hashtag", "prompt": "Renew car insurance #finance high priority", "expected": { "title": "Renew car insurance", "dueDate": null, "dueTime": null, "priority": "high", "category": "finance" } },
+
+    { "id": 46, "category": "edge_malformed", "prompt": "!!!", "expected": { "title": "!!!", "dueDate": null, "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 47, "category": "edge_malformed", "prompt": "1234567890", "expected": { "title": "1234567890", "dueDate": null, "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 48, "category": "edge_malformed", "prompt": "   call mom   ", "expected": { "title": "call mom", "dueDate": null, "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 49, "category": "edge_malformed", "prompt": "call mom tomorrow at 25:00", "expected": { "title": "call mom", "dueDate": "2026-08-10", "dueTime": null, "priority": "medium", "category": null } },
+    { "id": 50, "category": "edge_malformed", "prompt": "buy milk by 2026-99-99", "expected": { "title": "buy milk", "dueDate": null, "dueTime": null, "priority": "medium", "category": null } }
+  ]
+}
