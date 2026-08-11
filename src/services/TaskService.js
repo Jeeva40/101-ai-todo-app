@@ -48,7 +48,11 @@ export class TaskService {
 
   async getFilteredTasks(filterName = null) {
     const activeFilter = filterName || this.store.getState().filter || 'all';
-    const sortedTasks = await this.getTasks();
+    let sortedTasks = this.store.getState().tasks;
+    if (!sortedTasks || sortedTasks.length === 0) {
+      const rawTasks = await this.storage.getTasks();
+      sortedTasks = [...rawTasks].sort(TaskService.compareTasks);
+    }
 
     if (activeFilter === 'active') {
       return sortedTasks.filter(t => t.completed === false);

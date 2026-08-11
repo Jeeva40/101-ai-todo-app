@@ -10,9 +10,9 @@ import { AIPreviewModal } from './components/AIPreviewModal.js';
 import { ToastNotification } from './components/ToastNotification.js';
 
 /**
- * Application Bootstrap Entry Point.
+ * Application Bootstrap Function.
  */
-document.addEventListener('DOMContentLoaded', async () => {
+async function initApp() {
   console.log('Project 101 — AI Todo App initializing Phase 4 AI Subsystem...');
 
   // 1. Dependency Injection Bootstrapping
@@ -52,4 +52,11 @@ document.addEventListener('DOMContentLoaded', async () => {
   } catch (err) {
     ToastNotification.showError('Failed to load initial tasks.');
   }
-});
+}
+
+// Bootstrap safely regardless of whether DOMContentLoaded has already fired
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initApp);
+} else {
+  initApp();
+}
